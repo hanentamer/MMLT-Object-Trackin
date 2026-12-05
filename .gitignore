@@ -1,0 +1,19 @@
+# Large raw dataset & downloaded archives (reproducible via prepare_dataset.py)
+data/
+*.zip
+*.part
+
+# Large extracted feature cache (reproducible via extract_features.py)
+processed_data/*.npz
+
+# Rendered demo videos
+output_videos/
+
+# Python cache & environment
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.DS_Store
+Thumbs.db

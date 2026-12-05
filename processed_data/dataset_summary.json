@@ -1,0 +1,33 @@
+{
+  "total_sequences": 39,
+  "total_frames": 20981,
+  "train_sequences": 23,
+  "val_sequences": 8,
+  "test_sequences": 8,
+  "attribute_sequence_counts": {
+    "OCC": 23,
+    "FM": 21,
+    "MB": 16,
+    "IV": 18,
+    "SV": 28,
+    "BC": 18,
+    "DEF": 15,
+    "OV": 9,
+    "IPR": 24,
+    "OPR": 25,
+    "LR": 8
+  },
+  "failed_downloads": [
+    "Bird1.zip",
+    "Diving.zip",
+    "DragonBaby.zip",
+    "Human3.zip",
+    "Human9.zip",
+    "Jump.zip",
+    "Skating1.zip",
+    "Surfer.zip",
+    "Sylvester.zip",
+    "Walking.zip",
+    "Woman.zip"
+  ]
+}

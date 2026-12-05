@@ -1,0 +1,3 @@
+Model,OTE,Precision_20px,Success_Rate,FPS
+Decision Tree (Paper),12.08,0.92,0.85,13.74
+XGBoost (Paper),9.12,0.92,0.86,10.33

@@ -1,0 +1,17 @@
+opencv-contrib-python>=4.8.0
+numpy>=1.26.0
+pandas>=2.0.0
+scikit-learn>=1.4.0
+xgboost>=2.0.0
+lightgbm>=4.0.0
+catboost>=1.2.0
+torch>=2.1.0
+matplotlib>=3.8.0
+psutil>=5.9.0
+tqdm>=4.66.0
+joblib>=1.3.0
+requests>=2.31.0
+streamlit>=1.30.0
+streamlit-drawable-canvas-fix>=0.9.8
+ultralytics>=8.0.0
+torchvision>=0.16.0

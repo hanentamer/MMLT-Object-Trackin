@@ -1,0 +1,48 @@
+{
+  "seed": 42,
+  "train": [
+    "BlurCar2",
+    "BlurFace",
+    "Car4",
+    "CarDark",
+    "CarScale",
+    "ClifBar",
+    "Freeman4",
+    "Girl",
+    "Human4-2",
+    "Human6",
+    "Ironman",
+    "Jumping",
+    "Liquor",
+    "Matrix",
+    "MotorRolling",
+    "Panda",
+    "RedTeam",
+    "Shaking",
+    "Singer2",
+    "Skating2-2",
+    "Skiing",
+    "Soccer",
+    "Tiger2"
+  ],
+  "val": [
+    "Basketball",
+    "BlurBody",
+    "Couple",
+    "Deer",
+    "Football",
+    "Skating2-1",
+    "Trellis",
+    "Walking2"
+  ],
+  "test": [
+    "Biker",
+    "BlurOwl",
+    "Bolt",
+    "Box",
+    "Car1",
+    "Crowds",
+    "David",
+    "Dudek"
+  ]
+}
